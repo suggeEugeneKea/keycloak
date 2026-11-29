@@ -44,6 +44,46 @@ var DeviceTypesMaprittal = map[string]*DeviceData{
             { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
         },
     },
+    "DK 7030010": {
+        Manufacturer: "Rittal",
+        Model: "DK 7030010",
+        Slug: "rittal-dk-7030010",
+        UHeight: 0,
+        PartNumber: "4028177659339",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 0.6,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "init0", Type: "usb-mini-b", Label: "", Poe: false },
+            { Name: "serial", Type: "rj-12", Label: "", Poe: false },
+            { Name: "can", Type: "rj-45", Label: "CAN", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "power", Label: "", Type: "dc-terminal", MaximumDraw: 48, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+        },
+    },
     "DK 7030040": {
         Manufacturer: "Rittal",
         Model: "DK 7030040",
@@ -153,6 +193,80 @@ var DeviceTypesMaprittal = map[string]*DeviceData{
             { Name: "CMC III SU 1", Label: "" },
             { Name: "CMC III SU 2", Label: "" },
             { Name: "CMC III SU 3", Label: "" },
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+        },
+    },
+    "DK 7030110": {
+        Manufacturer: "Rittal",
+        Model: "DK 7030110",
+        Slug: "rittal-dk-7030110",
+        UHeight: 0,
+        PartNumber: "4028177659483",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 0.18,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "can1", Type: "rj-45", Label: "CAN 1", Poe: false },
+            { Name: "can2", Type: "rj-45", Label: "CAN 2", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+        },
+    },
+    "DK 7030111": {
+        Manufacturer: "Rittal",
+        Model: "DK 7030111",
+        Slug: "rittal-dk-7030111",
+        UHeight: 0,
+        PartNumber: "4028177659490",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 0.16,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "can1", Type: "rj-45", Label: "CAN 1", Poe: false },
+            { Name: "can2", Type: "rj-45", Label: "CAN 2", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
         },
         InventoryItems: []InventoryItem{
         },
