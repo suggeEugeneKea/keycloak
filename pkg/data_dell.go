@@ -2432,6 +2432,9 @@ var DeviceTypesMapdell = map[string]*DeviceData{
         ModuleBays: []ModuleBay{
             { Name: "PSU-1", Label: "1", Position: "1" },
             { Name: "PSU-2", Label: "2", Position: "2" },
+            { Name: "PCIe slot 1", Label: "", Position: "PCIe-1" },
+            { Name: "PCIe slot 2", Label: "", Position: "PCIe-2" },
+            { Name: "PCIe slot 3", Label: "", Position: "PCIe-4" },
         },
 			  DeviceBays: []DeviceBay{
         },
@@ -8317,6 +8320,45 @@ var DeviceTypesMapdell = map[string]*DeviceData{
             { Name: "Node 2", Label: "2" },
             { Name: "Node 3", Label: "3" },
             { Name: "Node 4", Label: "4" },
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+        },
+    },
+    "SC7020": {
+        Manufacturer: "Dell",
+        Model: "SC7020",
+        Slug: "dell-sc7020",
+        UHeight: 3,
+        PartNumber: "CT-SC7020",
+        IsFullDepth: true,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "parent",
+        Weight: 35,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "PSU Slot 1", Label: "", Position: "1" },
+            { Name: "PSU Slot 2", Label: "", Position: "2" },
+        },
+			  DeviceBays: []DeviceBay{
+            { Name: "Device Bay 1", Label: "" },
+            { Name: "Device Bay 2", Label: "" },
         },
         InventoryItems: []InventoryItem{
         },

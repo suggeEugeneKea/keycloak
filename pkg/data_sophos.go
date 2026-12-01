@@ -310,6 +310,56 @@ var DeviceTypesMapsophos = map[string]*DeviceData{
             { Name: "SFP(2)", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
         },
     },
+    "XG 310": {
+        Manufacturer: "Sophos",
+        Model: "XG 310",
+        Slug: "sophos-xg-310",
+        UHeight: 1,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 5.8,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console1", Type: "rj-45", Label: "COM", Poe: false },
+            { Name: "Console2", Type: "usb-micro-a", Label: "COM", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PSU", Label: "", Type: "iec-60320-c14", MaximumDraw: 49, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "1/LAN", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "2/WAN", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "3/DMZ", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "5", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "6", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "7", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "8", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "9", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "10", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "11", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "12", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+        },
+    },
     "XG 650": {
         Manufacturer: "Sophos",
         Model: "XG 650",

@@ -735,6 +735,200 @@ var DeviceTypesMapopengear = map[string]*DeviceData{
             { Name: "wan", Label: "", Type: "1000base-t", MgmtOnly: true },
         },
     },
+    "CM8004": {
+        Manufacturer: "Opengear",
+        Model: "CM8004",
+        Slug: "opengear-cm8004",
+        UHeight: 1,
+        PartNumber: "CM8004",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1.25,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "usb-c", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 1", Type: "rj-45", Label: "" },
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 24, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 24, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+        },
+    },
+    "CM8004-C": {
+        Manufacturer: "Opengear",
+        Model: "CM8004-C",
+        Slug: "opengear-cm8004-c",
+        UHeight: 1,
+        PartNumber: "CM8004-C",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1.55,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "usb-c", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 1", Type: "rj-45", Label: "" },
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 30, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 30, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "wwan0", Label: "", Type: "5g", MgmtOnly: false },
+        },
+    },
+    "CM8008": {
+        Manufacturer: "Opengear",
+        Model: "CM8008",
+        Slug: "opengear-cm8008",
+        UHeight: 1,
+        PartNumber: "CM8008",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1.25,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "usb-c", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 1", Type: "rj-45", Label: "" },
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "Port 5", Type: "rj-45", Label: "" },
+            { Name: "Port 6", Type: "rj-45", Label: "" },
+            { Name: "Port 7", Type: "rj-45", Label: "" },
+            { Name: "Port 8", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 24, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 24, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+        },
+    },
+    "CM8008-C": {
+        Manufacturer: "Opengear",
+        Model: "CM8008-C",
+        Slug: "opengear-cm8008-c",
+        UHeight: 1,
+        PartNumber: "CM8008-C",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1.55,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "usb-c", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 1", Type: "rj-45", Label: "" },
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "Port 5", Type: "rj-45", Label: "" },
+            { Name: "Port 6", Type: "rj-45", Label: "" },
+            { Name: "Port 7", Type: "rj-45", Label: "" },
+            { Name: "Port 8", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 30, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 30, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "wwan0", Label: "", Type: "5g", MgmtOnly: false },
+        },
+    },
     "CM8116": {
         Manufacturer: "Opengear",
         Model: "CM8116",
@@ -775,6 +969,64 @@ var DeviceTypesMapopengear = map[string]*DeviceData{
         PowerPorts: []PowerPort{
             { Name: "PS1", Label: "", Type: "iec-60320-c14", MaximumDraw: 50, AllocatedDraw: 30 },
             { Name: "PS2", Label: "", Type: "iec-60320-c14", MaximumDraw: 50, AllocatedDraw: 30 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "NET1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "NET2", Label: "", Type: "1000base-t", MgmtOnly: true },
+        },
+    },
+    "CM8116-DDC": {
+        Manufacturer: "Opengear",
+        Model: "CM8116-DDC",
+        Slug: "opengear-cm8116-ddc",
+        UHeight: 1,
+        PartNumber: "CM8116-DDC",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 4.5,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 1", Type: "rj-45", Label: "" },
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "Port 5", Type: "rj-45", Label: "" },
+            { Name: "Port 6", Type: "rj-45", Label: "" },
+            { Name: "Port 7", Type: "rj-45", Label: "" },
+            { Name: "Port 8", Type: "rj-45", Label: "" },
+            { Name: "Port 9", Type: "rj-45", Label: "" },
+            { Name: "Port 10", Type: "rj-45", Label: "" },
+            { Name: "Port 11", Type: "rj-45", Label: "" },
+            { Name: "Port 12", Type: "rj-45", Label: "" },
+            { Name: "Port 13", Type: "rj-45", Label: "" },
+            { Name: "Port 14", Type: "rj-45", Label: "" },
+            { Name: "Port 15", Type: "rj-45", Label: "" },
+            { Name: "Port 16", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 15, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 15, AllocatedDraw: 0 },
         },
         PowerOutlets: []PowerOutlet{
         },
@@ -849,6 +1101,80 @@ var DeviceTypesMapopengear = map[string]*DeviceData{
         PowerPorts: []PowerPort{
             { Name: "PS1", Label: "", Type: "iec-60320-c14", MaximumDraw: 50, AllocatedDraw: 30 },
             { Name: "PS2", Label: "", Type: "iec-60320-c14", MaximumDraw: 50, AllocatedDraw: 30 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "NET1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "NET2", Label: "", Type: "1000base-t", MgmtOnly: true },
+        },
+    },
+    "CM8132-DDC": {
+        Manufacturer: "Opengear",
+        Model: "CM8132-DDC",
+        Slug: "opengear-cm8132-ddc",
+        UHeight: 1,
+        PartNumber: "CM8132-DDC",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 4.5,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 1", Type: "rj-45", Label: "" },
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "Port 5", Type: "rj-45", Label: "" },
+            { Name: "Port 6", Type: "rj-45", Label: "" },
+            { Name: "Port 7", Type: "rj-45", Label: "" },
+            { Name: "Port 8", Type: "rj-45", Label: "" },
+            { Name: "Port 9", Type: "rj-45", Label: "" },
+            { Name: "Port 10", Type: "rj-45", Label: "" },
+            { Name: "Port 11", Type: "rj-45", Label: "" },
+            { Name: "Port 12", Type: "rj-45", Label: "" },
+            { Name: "Port 13", Type: "rj-45", Label: "" },
+            { Name: "Port 14", Type: "rj-45", Label: "" },
+            { Name: "Port 15", Type: "rj-45", Label: "" },
+            { Name: "Port 16", Type: "rj-45", Label: "" },
+            { Name: "Port 17", Type: "rj-45", Label: "" },
+            { Name: "Port 18", Type: "rj-45", Label: "" },
+            { Name: "Port 19", Type: "rj-45", Label: "" },
+            { Name: "Port 20", Type: "rj-45", Label: "" },
+            { Name: "Port 21", Type: "rj-45", Label: "" },
+            { Name: "Port 22", Type: "rj-45", Label: "" },
+            { Name: "Port 23", Type: "rj-45", Label: "" },
+            { Name: "Port 24", Type: "rj-45", Label: "" },
+            { Name: "Port 25", Type: "rj-45", Label: "" },
+            { Name: "Port 26", Type: "rj-45", Label: "" },
+            { Name: "Port 27", Type: "rj-45", Label: "" },
+            { Name: "Port 28", Type: "rj-45", Label: "" },
+            { Name: "Port 29", Type: "rj-45", Label: "" },
+            { Name: "Port 30", Type: "rj-45", Label: "" },
+            { Name: "Port 31", Type: "rj-45", Label: "" },
+            { Name: "Port 32", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 15, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 15, AllocatedDraw: 0 },
         },
         PowerOutlets: []PowerOutlet{
         },
@@ -1047,6 +1373,96 @@ var DeviceTypesMapopengear = map[string]*DeviceData{
             { Name: "NET2", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: true },
             { Name: "NET3", Label: "", Type: "1000base-t", MgmtOnly: true },
             { Name: "NET4", Label: "", Type: "1000base-t", MgmtOnly: true },
+        },
+    },
+    "CM8148-DDC": {
+        Manufacturer: "Opengear",
+        Model: "CM8148-DDC",
+        Slug: "opengear-cm8148-ddc",
+        UHeight: 1,
+        PartNumber: "CM8148-DDC",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 4.5,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 1", Type: "rj-45", Label: "" },
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "Port 5", Type: "rj-45", Label: "" },
+            { Name: "Port 6", Type: "rj-45", Label: "" },
+            { Name: "Port 7", Type: "rj-45", Label: "" },
+            { Name: "Port 8", Type: "rj-45", Label: "" },
+            { Name: "Port 9", Type: "rj-45", Label: "" },
+            { Name: "Port 10", Type: "rj-45", Label: "" },
+            { Name: "Port 11", Type: "rj-45", Label: "" },
+            { Name: "Port 12", Type: "rj-45", Label: "" },
+            { Name: "Port 13", Type: "rj-45", Label: "" },
+            { Name: "Port 14", Type: "rj-45", Label: "" },
+            { Name: "Port 15", Type: "rj-45", Label: "" },
+            { Name: "Port 16", Type: "rj-45", Label: "" },
+            { Name: "Port 17", Type: "rj-45", Label: "" },
+            { Name: "Port 18", Type: "rj-45", Label: "" },
+            { Name: "Port 19", Type: "rj-45", Label: "" },
+            { Name: "Port 20", Type: "rj-45", Label: "" },
+            { Name: "Port 21", Type: "rj-45", Label: "" },
+            { Name: "Port 22", Type: "rj-45", Label: "" },
+            { Name: "Port 23", Type: "rj-45", Label: "" },
+            { Name: "Port 24", Type: "rj-45", Label: "" },
+            { Name: "Port 25", Type: "rj-45", Label: "" },
+            { Name: "Port 26", Type: "rj-45", Label: "" },
+            { Name: "Port 27", Type: "rj-45", Label: "" },
+            { Name: "Port 28", Type: "rj-45", Label: "" },
+            { Name: "Port 29", Type: "rj-45", Label: "" },
+            { Name: "Port 30", Type: "rj-45", Label: "" },
+            { Name: "Port 31", Type: "rj-45", Label: "" },
+            { Name: "Port 32", Type: "rj-45", Label: "" },
+            { Name: "Port 33", Type: "rj-45", Label: "" },
+            { Name: "Port 34", Type: "rj-45", Label: "" },
+            { Name: "Port 35", Type: "rj-45", Label: "" },
+            { Name: "Port 36", Type: "rj-45", Label: "" },
+            { Name: "Port 37", Type: "rj-45", Label: "" },
+            { Name: "Port 38", Type: "rj-45", Label: "" },
+            { Name: "Port 39", Type: "rj-45", Label: "" },
+            { Name: "Port 40", Type: "rj-45", Label: "" },
+            { Name: "Port 41", Type: "rj-45", Label: "" },
+            { Name: "Port 42", Type: "rj-45", Label: "" },
+            { Name: "Port 43", Type: "rj-45", Label: "" },
+            { Name: "Port 44", Type: "rj-45", Label: "" },
+            { Name: "Port 45", Type: "rj-45", Label: "" },
+            { Name: "Port 46", Type: "rj-45", Label: "" },
+            { Name: "Port 47", Type: "rj-45", Label: "" },
+            { Name: "Port 48", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 15, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 15, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "NET1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "NET2", Label: "", Type: "1000base-t", MgmtOnly: true },
         },
     },
     "CM8196-10G": {
@@ -1981,6 +2397,105 @@ var DeviceTypesMapopengear = map[string]*DeviceData{
             { Name: "wlan0", Label: "", Type: "ieee802.11n", MgmtOnly: true },
         },
     },
+    "OM1204": {
+        Manufacturer: "Opengear",
+        Model: "OM1204",
+        Slug: "opengear-om1204",
+        UHeight: 1,
+        PartNumber: "OM1204",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Port 1", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+            { Name: "USB C", Type: "usb-a", Label: "" },
+            { Name: "USB D", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+        },
+    },
+    "OM1204-4E": {
+        Manufacturer: "Opengear",
+        Model: "OM1204-4E",
+        Slug: "opengear-om1204-4e",
+        UHeight: 1,
+        PartNumber: "OM1204-4E",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Port 1", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+            { Name: "USB C", Type: "usb-a", Label: "" },
+            { Name: "USB D", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "sw0", Label: "", Type: "bridge", MgmtOnly: false },
+            { Name: "sw0p1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p4", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
     "OM1204-4E-L": {
         Manufacturer: "Opengear",
         Model: "OM1204-4E-L",
@@ -2034,6 +2549,165 @@ var DeviceTypesMapopengear = map[string]*DeviceData{
             { Name: "sw0p4", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
+    "OM1204-L": {
+        Manufacturer: "Opengear",
+        Model: "OM1204-L",
+        Slug: "opengear-om1204-l",
+        UHeight: 1,
+        PartNumber: "OM1204-L",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Port 1", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+            { Name: "USB C", Type: "usb-a", Label: "" },
+            { Name: "USB D", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "wwan0", Label: "", Type: "lte", MgmtOnly: false },
+        },
+    },
+    "OM1208": {
+        Manufacturer: "Opengear",
+        Model: "OM1208",
+        Slug: "opengear-om1208",
+        UHeight: 1,
+        PartNumber: "OM1208",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Port 1", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "Port 5", Type: "rj-45", Label: "" },
+            { Name: "Port 6", Type: "rj-45", Label: "" },
+            { Name: "Port 7", Type: "rj-45", Label: "" },
+            { Name: "Port 8", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+            { Name: "USB C", Type: "usb-a", Label: "" },
+            { Name: "USB D", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+        },
+    },
+    "OM1208-8E": {
+        Manufacturer: "Opengear",
+        Model: "OM1208-8E",
+        Slug: "opengear-om1208-8e",
+        UHeight: 1,
+        PartNumber: "OM1208-8E",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Port 1", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "Port 5", Type: "rj-45", Label: "" },
+            { Name: "Port 6", Type: "rj-45", Label: "" },
+            { Name: "Port 7", Type: "rj-45", Label: "" },
+            { Name: "Port 8", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+            { Name: "USB C", Type: "usb-a", Label: "" },
+            { Name: "USB D", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "sw0", Label: "", Type: "bridge", MgmtOnly: false },
+            { Name: "sw0p1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p5", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p6", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p7", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p8", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
     "OM1208-8E-L": {
         Manufacturer: "Opengear",
         Model: "OM1208-8E-L",
@@ -2084,6 +2758,280 @@ var DeviceTypesMapopengear = map[string]*DeviceData{
             { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "wwan0", Label: "", Type: "lte", MgmtOnly: false },
+            { Name: "sw0", Label: "", Type: "bridge", MgmtOnly: false },
+            { Name: "sw0p1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p5", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p6", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p7", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p8", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
+    "OM1208-L": {
+        Manufacturer: "Opengear",
+        Model: "OM1208-L",
+        Slug: "opengear-om1208-l",
+        UHeight: 1,
+        PartNumber: "OM1208-L",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Port 1", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "Port 5", Type: "rj-45", Label: "" },
+            { Name: "Port 6", Type: "rj-45", Label: "" },
+            { Name: "Port 7", Type: "rj-45", Label: "" },
+            { Name: "Port 8", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+            { Name: "USB C", Type: "usb-a", Label: "" },
+            { Name: "USB D", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "wwan0", Label: "", Type: "lte", MgmtOnly: false },
+        },
+    },
+    "OM1304-4E": {
+        Manufacturer: "Opengear",
+        Model: "OM1304-4E",
+        Slug: "opengear-om1304-4e",
+        UHeight: 1,
+        PartNumber: "OM1304-4E",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1.45,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "usb-c", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 1", Type: "rj-45", Label: "" },
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 32, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 32, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "sw0", Label: "", Type: "bridge", MgmtOnly: false },
+            { Name: "sw0p1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p4", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
+    "OM1304-4E-C": {
+        Manufacturer: "Opengear",
+        Model: "OM1304-4E-C",
+        Slug: "opengear-om1304-4e-c",
+        UHeight: 1,
+        PartNumber: "OM1304-4E-C",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1.65,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "usb-c", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 1", Type: "rj-45", Label: "" },
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 38, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 38, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "wwan0", Label: "", Type: "5g", MgmtOnly: false },
+            { Name: "sw0", Label: "", Type: "bridge", MgmtOnly: false },
+            { Name: "sw0p1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p4", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
+    "OM1308-8E": {
+        Manufacturer: "Opengear",
+        Model: "OM1308-8E",
+        Slug: "opengear-om1308-8e",
+        UHeight: 1,
+        PartNumber: "OM1308-8E",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1.45,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "usb-c", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 1", Type: "rj-45", Label: "" },
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "Port 5", Type: "rj-45", Label: "" },
+            { Name: "Port 6", Type: "rj-45", Label: "" },
+            { Name: "Port 7", Type: "rj-45", Label: "" },
+            { Name: "Port 8", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 32, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 32, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "sw0", Label: "", Type: "bridge", MgmtOnly: false },
+            { Name: "sw0p1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p5", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p6", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p7", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sw0p8", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
+    "OM1308-8E-C": {
+        Manufacturer: "Opengear",
+        Model: "OM1308-8E-C",
+        Slug: "opengear-om1308-8e-c",
+        UHeight: 1,
+        PartNumber: "OM1308-8E-C",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1.65,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "usb-c", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+            { Name: "Port 1", Type: "rj-45", Label: "" },
+            { Name: "Port 2", Type: "rj-45", Label: "" },
+            { Name: "Port 3", Type: "rj-45", Label: "" },
+            { Name: "Port 4", Type: "rj-45", Label: "" },
+            { Name: "Port 5", Type: "rj-45", Label: "" },
+            { Name: "Port 6", Type: "rj-45", Label: "" },
+            { Name: "Port 7", Type: "rj-45", Label: "" },
+            { Name: "Port 8", Type: "rj-45", Label: "" },
+            { Name: "USB A", Type: "usb-a", Label: "" },
+            { Name: "USB B", Type: "usb-a", Label: "" },
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 38, AllocatedDraw: 0 },
+            { Name: "PS2", Label: "", Type: "dc-terminal", MaximumDraw: 38, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "net1", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "net2", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "wwan0", Label: "", Type: "5g", MgmtOnly: false },
             { Name: "sw0", Label: "", Type: "bridge", MgmtOnly: false },
             { Name: "sw0p1", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "sw0p2", Label: "", Type: "1000base-t", MgmtOnly: false },
