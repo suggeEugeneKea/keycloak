@@ -2,6 +2,81 @@
 package devices
 
 var DeviceTypesMaplorex = map[string]*DeviceData{
+    "CN101A 4K Deterrence IP PoE Wired Turret Camera": {
+        Manufacturer: "Lorex",
+        Model: "CN101A 4K Deterrence IP PoE Wired Turret Camera",
+        Slug: "lorex-cn101a-4k-deterrence-ip-poe-wired-turret-camera",
+        UHeight: 0,
+        PartNumber: "CN101A 4K Deterrence IP PoE Wired Turret Camera",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 327,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "DC IN", Label: "", Type: "dc-terminal", MaximumDraw: 0, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+        },
+    },
+    "Connect X3 4K PoE Vandal-Resistant Dome Camera": {
+        Manufacturer: "Lorex",
+        Model: "Connect X3 4K PoE Vandal-Resistant Dome Camera",
+        Slug: "lorex-connect-x3-4k-poe-vandal-resistant-dome-camera",
+        UHeight: 0,
+        PartNumber: "Connect X3 4K PoE Vandal-Resistant Dome Camera",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 420,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "DC IN", Label: "", Type: "dc-terminal", MaximumDraw: 0, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "microSD", Label: "", Position: "microSD" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+        },
+    },
     "E841CD": {
         Manufacturer: "Lorex",
         Model: "E841CD",

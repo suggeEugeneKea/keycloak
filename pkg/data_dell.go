@@ -5234,11 +5234,11 @@ var DeviceTypesMapdell = map[string]*DeviceData{
         UHeight: 5,
         PartNumber: "",
         IsFullDepth: true,
-        Airflow: "",
-        FrontImage: false,
-        RearImage: false,
+        Airflow: "front-to-rear",
+        FrontImage: true,
+        RearImage: true,
         SubdeviceRole: "",
-        Weight: 0,
+        Weight: 61.1,
         WeightUnit: "",
         IsPowered: false,
         ConsolePorts: []ConsolePort{
@@ -5247,8 +5247,6 @@ var DeviceTypesMapdell = map[string]*DeviceData{
         ConsoleServerPorts: []ConsoleServerPort{
         },
         PowerPorts: []PowerPort{
-            { Name: "Power 1", Label: "", Type: "iec-60320-c14", MaximumDraw: 750, AllocatedDraw: 0 },
-            { Name: "Power 2", Label: "", Type: "iec-60320-c14", MaximumDraw: 750, AllocatedDraw: 0 },
         },
         PowerOutlets: []PowerOutlet{
         },
@@ -5257,6 +5255,13 @@ var DeviceTypesMapdell = map[string]*DeviceData{
         RearPorts: []RearPort{
         },
         ModuleBays: []ModuleBay{
+            { Name: "PS1", Label: "", Position: "PS1" },
+            { Name: "PS2", Label: "", Position: "PS2" },
+            { Name: "PCIe Slot 1", Label: "", Position: "PCIe-1" },
+            { Name: "PCIe Slot 2", Label: "", Position: "PCIe-2" },
+            { Name: "PCIe Slot 3", Label: "", Position: "PCIe-3" },
+            { Name: "PCIe Slot 4", Label: "", Position: "PCIe-4" },
+            { Name: "PCIe Slot 5", Label: "", Position: "PCIe-5" },
         },
 			  DeviceBays: []DeviceBay{
         },

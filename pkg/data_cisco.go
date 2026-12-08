@@ -19710,7 +19710,6 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
             { Name: "GigabitEthernet0/1", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "GigabitEthernet0/2", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "GigabitEthernet0/3", Label: "", Type: "1000base-t", MgmtOnly: false },
