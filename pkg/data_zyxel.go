@@ -1863,4 +1863,150 @@ var DeviceTypesMapzyxel = map[string]*DeviceData{
             { Name: "mgmt", Label: "", Type: "virtual", MgmtOnly: true },
         },
     },
+    "XMG1915-10E": {
+        Manufacturer: "Zyxel",
+        Model: "XMG1915-10E",
+        Slug: "zyxel-xmg1915-10e",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 760,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "DC-in", Label: "", Type: "dc-terminal", MaximumDraw: 15, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "1", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "2", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "3", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "4", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "5", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "6", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "7", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "8", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "9", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "10", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+        },
+    },
+    "XMG1915-10EP": {
+        Manufacturer: "Zyxel",
+        Model: "XMG1915-10EP",
+        Slug: "zyxel-xmg1915-10ep",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 780,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "DC-in", Label: "", Type: "dc-terminal", MaximumDraw: 163, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "1", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "2", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "3", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "4", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "5", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "6", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "7", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "8", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "9", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "10", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+        },
+    },
+    "XMG1915-18EP": {
+        Manufacturer: "Zyxel",
+        Model: "XMG1915-18EP",
+        Slug: "zyxel-xmg1915-18ep",
+        UHeight: 1,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 2600,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "AC-in", Label: "", Type: "iec-60320-c14", MaximumDraw: 227, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "1", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "2", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "3", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "4", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "5", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "6", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "7", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "8", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "9", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "10", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "11", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "12", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "13", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "14", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "15", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "16", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "17", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "18", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+        },
+    },
 }

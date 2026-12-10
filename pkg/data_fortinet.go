@@ -7331,6 +7331,7 @@ var DeviceTypesMapfortinet = map[string]*DeviceData{
             { Name: "wan2", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "sfp1", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
             { Name: "sfp2", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "wwan", Label: "", Type: "5g", MgmtOnly: false },
         },
     },
     "FortiGate-600D": {

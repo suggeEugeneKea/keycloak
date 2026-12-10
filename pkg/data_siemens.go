@@ -2,6 +2,52 @@
 package devices
 
 var DeviceTypesMapsiemens = map[string]*DeviceData{
+    "SCALANCE XB205-3": {
+        Manufacturer: "Siemens",
+        Model: "SCALANCE XB205-3",
+        Slug: "siemens-scalance-xb205-3",
+        UHeight: 0,
+        PartNumber: "6GK5205-3BB00-2AB2",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 0.35,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "rj-11", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "Power 1", Label: "", Type: "dc-terminal", MaximumDraw: 8, AllocatedDraw: 0 },
+            { Name: "Power 2", Label: "", Type: "dc-terminal", MaximumDraw: 8, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "fastethernet 0/1", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/2", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/3", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/4", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/5", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/6", Label: "", Type: "100base-fx", MgmtOnly: false },
+            { Name: "fastethernet 0/7", Label: "", Type: "100base-fx", MgmtOnly: false },
+            { Name: "fastethernet 0/8", Label: "", Type: "100base-fx", MgmtOnly: false },
+        },
+    },
     "SCALANCE XB208": {
         Manufacturer: "Siemens",
         Model: "SCALANCE XB208",
@@ -100,6 +146,52 @@ var DeviceTypesMapsiemens = map[string]*DeviceData{
             { Name: "fastethernet 0/14", Label: "", Type: "100base-tx", MgmtOnly: false },
             { Name: "fastethernet 0/15", Label: "", Type: "100base-tx", MgmtOnly: false },
             { Name: "fastethernet 0/16", Label: "", Type: "100base-tx", MgmtOnly: false },
+        },
+    },
+    "SCALANCE XC208": {
+        Manufacturer: "Siemens",
+        Model: "SCALANCE XC208",
+        Slug: "siemens-scalance-xc208",
+        UHeight: 0,
+        PartNumber: "6GK5208-0BA00-2AC2",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 0.52,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "rj-11", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "Power 1", Label: "", Type: "dc-terminal", MaximumDraw: 5, AllocatedDraw: 0 },
+            { Name: "Power 2", Label: "", Type: "dc-terminal", MaximumDraw: 5, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "fastethernet 0/1", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/2", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/3", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/4", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/5", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/6", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/7", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "fastethernet 0/8", Label: "", Type: "100base-tx", MgmtOnly: false },
         },
     },
 }
