@@ -15056,24 +15056,24 @@ var DeviceTypesMaphpe = map[string]*DeviceData{
         RearPorts: []RearPort{
         },
         ModuleBays: []ModuleBay{
+            { Name: "port0", Label: "", Position: "port0" },
+            { Name: "port17", Label: "", Position: "port17" },
+            { Name: "port18", Label: "", Position: "port18" },
+            { Name: "port19", Label: "", Position: "port19" },
+            { Name: "port20", Label: "", Position: "port20" },
+            { Name: "port21", Label: "", Position: "port21" },
+            { Name: "port22", Label: "", Position: "port22" },
+            { Name: "port23", Label: "", Position: "port23" },
+            { Name: "port24", Label: "", Position: "port24" },
+            { Name: "port25", Label: "", Position: "port25" },
+            { Name: "port26", Label: "", Position: "port26" },
+            { Name: "port27", Label: "", Position: "port27" },
         },
 			  DeviceBays: []DeviceBay{
         },
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "port0", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
-            { Name: "port17", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
-            { Name: "port18", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
-            { Name: "port19", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
-            { Name: "port20", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
-            { Name: "port21", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
-            { Name: "port22", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
-            { Name: "port23", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
-            { Name: "port24", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
-            { Name: "port25", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
-            { Name: "port26", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
-            { Name: "port27", Label: "", Type: "16gfc-sfpp", MgmtOnly: false },
         },
     },
     "Brocade 8Gb SAN Switch for HPE BladeSystem c-Class": {
@@ -20942,51 +20942,6 @@ var DeviceTypesMaphpe = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-        },
-    },
-    "HPE Virtual Connect Flex-10/10D Module for c-Class BladeSystem": {
-        Manufacturer: "HPE",
-        Model: "HPE Virtual Connect Flex-10/10D Module for c-Class BladeSystem",
-        Slug: "hpe-638526-b21",
-        UHeight: 0,
-        PartNumber: "638526-B21",
-        IsFullDepth: false,
-        Airflow: "",
-        FrontImage: false,
-        RearImage: false,
-        SubdeviceRole: "child",
-        Weight: 0,
-        WeightUnit: "",
-        IsPowered: false,
-        ConsolePorts: []ConsolePort{
-        },
-        ConsoleServerPorts: []ConsoleServerPort{
-        },
-        PowerPorts: []PowerPort{
-        },
-        PowerOutlets: []PowerOutlet{
-        },
-        FrontPorts: []FrontPort{
-        },
-        RearPorts: []RearPort{
-        },
-        ModuleBays: []ModuleBay{
-        },
-			  DeviceBays: []DeviceBay{
-        },
-        InventoryItems: []InventoryItem{
-        },
-        Interfaces: []Interface{
-            { Name: "Port X1", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
-            { Name: "Port X2", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
-            { Name: "Port X3", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
-            { Name: "Port X4", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
-            { Name: "Port X5", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
-            { Name: "Port X6", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
-            { Name: "Port X7", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
-            { Name: "Port X8", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
-            { Name: "Port X9", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
-            { Name: "Port X10", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
         },
     },
     "MSA 2050 Enclosure": {
@@ -31452,6 +31407,51 @@ var DeviceTypesMaphpe = map[string]*DeviceData{
             { Name: "iLO", Label: "", Type: "virtual", MgmtOnly: true },
         },
     },
+    "Virtual Connect Flex-10/10D Module for c-Class BladeSystem": {
+        Manufacturer: "HPE",
+        Model: "Virtual Connect Flex-10/10D Module for c-Class BladeSystem",
+        Slug: "hpe-638526-b21",
+        UHeight: 0,
+        PartNumber: "638526-B21",
+        IsFullDepth: false,
+        Airflow: "",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 1.27,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "X1", Label: "", Position: "X1" },
+            { Name: "X2", Label: "", Position: "X2" },
+            { Name: "X3", Label: "", Position: "X3" },
+            { Name: "X4", Label: "", Position: "X4" },
+            { Name: "X5", Label: "", Position: "X5" },
+            { Name: "X6", Label: "", Position: "X6" },
+            { Name: "X7", Label: "", Position: "X7" },
+            { Name: "X8", Label: "", Position: "X8" },
+            { Name: "X9", Label: "", Position: "X9" },
+            { Name: "X10", Label: "", Position: "X10" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+        },
+    },
     "Virtual Connect FlexFabric 10Gb/24-Port Module for c-Class BladeSystem": {
         Manufacturer: "HPE",
         Model: "Virtual Connect FlexFabric 10Gb/24-Port Module for c-Class BladeSystem",
@@ -31495,6 +31495,53 @@ var DeviceTypesMaphpe = map[string]*DeviceData{
             { Name: "Port X8", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
         },
     },
+    "Virtual Connect FlexFabric-20/40 F8 Module for c-Class BladeSystem": {
+        Manufacturer: "HPE",
+        Model: "Virtual Connect FlexFabric-20/40 F8 Module for c-Class BladeSystem",
+        Slug: "hpe-691367-b21",
+        UHeight: 0,
+        PartNumber: "691367-B21",
+        IsFullDepth: false,
+        Airflow: "",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 2.05,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "Q1", Label: "", Position: "Q1" },
+            { Name: "Q2", Label: "", Position: "Q2" },
+            { Name: "Q3", Label: "", Position: "Q3" },
+            { Name: "Q4", Label: "", Position: "Q4" },
+            { Name: "X1", Label: "", Position: "X1" },
+            { Name: "X2", Label: "", Position: "X2" },
+            { Name: "X3", Label: "", Position: "X3" },
+            { Name: "X4", Label: "", Position: "X4" },
+            { Name: "X5", Label: "", Position: "X5" },
+            { Name: "X6", Label: "", Position: "X6" },
+            { Name: "X7", Label: "", Position: "X7" },
+            { Name: "X8", Label: "", Position: "X8" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+        },
+    },
     "Virtual Connect SE 100Gb F32 Module for Synergy": {
         Manufacturer: "HPE",
         Model: "Virtual Connect SE 100Gb F32 Module for Synergy",
@@ -31510,7 +31557,7 @@ var DeviceTypesMaphpe = map[string]*DeviceData{
         WeightUnit: "",
         IsPowered: false,
         ConsolePorts: []ConsolePort{
-            { Name: "interconnect {module}, Serial Console", Type: "usb-micro-b", Label: "", Poe: false },
+            { Name: "Serial Console", Type: "usb-micro-b", Label: "", Poe: false },
         },
         ConsoleServerPorts: []ConsoleServerPort{
         },
@@ -31523,26 +31570,26 @@ var DeviceTypesMaphpe = map[string]*DeviceData{
         RearPorts: []RearPort{
         },
         ModuleBays: []ModuleBay{
+            { Name: "L1", Label: "", Position: "L1" },
+            { Name: "L2", Label: "", Position: "L2" },
+            { Name: "L3", Label: "", Position: "L3" },
+            { Name: "L4", Label: "", Position: "L4" },
+            { Name: "Q1", Label: "", Position: "Q1" },
+            { Name: "Q2", Label: "", Position: "Q2" },
+            { Name: "Q3", Label: "", Position: "Q3" },
+            { Name: "Q4", Label: "", Position: "Q4" },
+            { Name: "Q5", Label: "", Position: "Q5" },
+            { Name: "Q6", Label: "", Position: "Q6" },
+            { Name: "Q7", Label: "", Position: "Q7" },
+            { Name: "Q8", Label: "", Position: "Q8" },
+            { Name: "X1", Label: "", Position: "X1" },
+            { Name: "X2", Label: "", Position: "X2" },
         },
 			  DeviceBays: []DeviceBay{
         },
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "interconnect {module}, L1", Label: "", Type: "other", MgmtOnly: false },
-            { Name: "interconnect {module}, L2", Label: "", Type: "other", MgmtOnly: false },
-            { Name: "interconnect {module}, L3", Label: "", Type: "other", MgmtOnly: false },
-            { Name: "interconnect {module}, L4", Label: "", Type: "other", MgmtOnly: false },
-            { Name: "interconnect {module}, Q1", Label: "", Type: "50gbase-x-sfp28", MgmtOnly: false },
-            { Name: "interconnect {module}, Q2", Label: "", Type: "50gbase-x-sfp28", MgmtOnly: false },
-            { Name: "interconnect {module}, Q3", Label: "", Type: "50gbase-x-sfp28", MgmtOnly: false },
-            { Name: "interconnect {module}, Q4", Label: "", Type: "50gbase-x-sfp28", MgmtOnly: false },
-            { Name: "interconnect {module}, Q5", Label: "", Type: "50gbase-x-sfp28", MgmtOnly: false },
-            { Name: "interconnect {module}, Q6", Label: "", Type: "50gbase-x-sfp28", MgmtOnly: false },
-            { Name: "interconnect {module}, Q7", Label: "", Type: "50gbase-x-sfp28", MgmtOnly: false },
-            { Name: "interconnect {module}, Q8", Label: "", Type: "50gbase-x-sfp28", MgmtOnly: false },
-            { Name: "interconnect {module}, X1", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
-            { Name: "interconnect {module}, X2", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
         },
     },
     "Virtual Connect SE 40Gb F8 Module for Synergy": {
