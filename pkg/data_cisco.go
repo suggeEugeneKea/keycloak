@@ -68424,6 +68424,102 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "CIMC", Label: "M", Type: "1000base-t", MgmtOnly: true },
         },
     },
+    "UCS XE130c M8 32": {
+        Manufacturer: "Cisco",
+        Model: "UCS XE130c M8 32",
+        Slug: "cisco-ucs-xe130c-m8-32",
+        UHeight: 0,
+        PartNumber: "UCSXE-130C-M8-32",
+        IsFullDepth: false,
+        Airflow: "",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 0,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "Drive 1", Label: "", Position: "1" },
+            { Name: "Drive 2", Label: "", Position: "2" },
+            { Name: "Drive 3", Label: "", Position: "3" },
+            { Name: "Drive 4", Label: "", Position: "4" },
+            { Name: "M.2 1", Label: "", Position: "1" },
+            { Name: "M.2 2", Label: "", Position: "2" },
+            { Name: "PCIe GPU", Label: "", Position: "1" },
+            { Name: "PCIe Peripheral", Label: "", Position: "2" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "Uplink eCMC1", Label: "", Type: "25gbase-kr", MgmtOnly: false },
+            { Name: "Uplink eCMC2", Label: "", Type: "25gbase-kr", MgmtOnly: false },
+            { Name: "Host 1", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Host 2", Label: "", Type: "10gbase-t", MgmtOnly: false },
+        },
+    },
+    "UCS XE9305": {
+        Manufacturer: "Cisco",
+        Model: "UCS XE9305",
+        Slug: "cisco-ucs-xe9305",
+        UHeight: 3,
+        PartNumber: "UCSXE-9305-U",
+        IsFullDepth: false,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "parent",
+        Weight: 17.21,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "eCMC 1", Label: "", Position: "1" },
+            { Name: "eCMC 2", Label: "", Position: "2" },
+            { Name: "PSU 1", Label: "", Position: "1" },
+            { Name: "PSU 2", Label: "", Position: "2" },
+            { Name: "Fan 1", Label: "", Position: "1" },
+            { Name: "Fan 2", Label: "", Position: "2" },
+            { Name: "Fan 3", Label: "", Position: "3" },
+            { Name: "Fan 4", Label: "", Position: "4" },
+            { Name: "Fan 5", Label: "", Position: "5" },
+        },
+			  DeviceBays: []DeviceBay{
+            { Name: "Slot 1", Label: "" },
+            { Name: "Slot 2", Label: "" },
+            { Name: "Slot 3", Label: "" },
+            { Name: "Slot 4", Label: "" },
+            { Name: "Slot 5", Label: "" },
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+        },
+    },
     "UCS-C200-M2": {
         Manufacturer: "Cisco",
         Model: "UCS-C200-M2",

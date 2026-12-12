@@ -3214,6 +3214,53 @@ var DeviceTypesMapmikrotik = map[string]*DeviceData{
             { Name: "sfp1", Label: "2.5G SFP", Type: "10gbase-x-sfpp", MgmtOnly: false },
         },
     },
+    "L009UiGS-2HaxD-IN": {
+        Manufacturer: "MikroTik",
+        Model: "L009UiGS-2HaxD-IN",
+        Slug: "mikrotik-l009uigs-2haxd-in",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 0,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "serial0", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "power1", Label: "", Type: "dc-terminal", MaximumDraw: 47, AllocatedDraw: 14 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "ether1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ether2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ether3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ether4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ether5", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ether6", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ether7", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ether8", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "sfp1", Label: "", Type: "2.5gbase-x-sfp", MgmtOnly: false },
+            { Name: "wifi1", Label: "", Type: "ieee802.11ax", MgmtOnly: false },
+        },
+    },
     "L009UiGS-RM": {
         Manufacturer: "MikroTik",
         Model: "L009UiGS-RM",
@@ -5142,6 +5189,47 @@ var DeviceTypesMapmikrotik = map[string]*DeviceData{
             { Name: "Wireless 2.4 GHz", Label: "", Type: "ieee802.11ax", MgmtOnly: false },
             { Name: "Wireless 5 GHz", Label: "", Type: "ieee802.11ax", MgmtOnly: false },
             { Name: "usb", Label: "", Type: "lte", MgmtOnly: false },
+        },
+    },
+    "hAP ax lite": {
+        Manufacturer: "MikroTik",
+        Model: "hAP ax lite",
+        Slug: "mikrotik-hap-ax-lite",
+        UHeight: 0,
+        PartNumber: "L41G-2axD",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 0,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "USB-C", Label: "", Type: "usb-c", MaximumDraw: 8, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "ether1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ether2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ether3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ether4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "wifi1", Label: "", Type: "ieee802.11ax", MgmtOnly: false },
         },
     },
     "hAP ax lite LTE6": {

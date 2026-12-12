@@ -284,6 +284,7 @@ var DeviceTypesMap = map[string]map[string]*DeviceData{
     "Netonix": DeviceTypesMapnetonix,
     "Neutron": DeviceTypesMapneutron,
     "Nexconec": DeviceTypesMapnexconec,
+    "Nexthop AI": DeviceTypesMapnexthop_ai,
     "Niagara": DeviceTypesMapniagara,
     "Night Owl": DeviceTypesMapnight_owl,
     "Nokia": DeviceTypesMapnokia,
