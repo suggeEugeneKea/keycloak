@@ -1378,7 +1378,7 @@ var DeviceTypesMapaxis = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "P1488-LE": {
@@ -2210,7 +2210,7 @@ var DeviceTypesMapaxis = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "Q1805-LE": {
@@ -2246,7 +2246,7 @@ var DeviceTypesMapaxis = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "Q1806-LE": {
@@ -2282,7 +2282,7 @@ var DeviceTypesMapaxis = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "Q1808-LE": {
@@ -2643,7 +2643,7 @@ var DeviceTypesMapaxis = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "Q3628-VE": {
@@ -2679,7 +2679,7 @@ var DeviceTypesMapaxis = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "Q3819-PVE": {

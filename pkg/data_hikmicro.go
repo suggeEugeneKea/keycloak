@@ -2817,7 +2817,7 @@ var DeviceTypesMaphikmicro = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "HM-TD7168-75": {
@@ -2854,7 +2854,7 @@ var DeviceTypesMaphikmicro = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "HM-TD71C8-55": {
@@ -2891,7 +2891,7 @@ var DeviceTypesMaphikmicro = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "HM-TD71C8-75": {
@@ -2928,7 +2928,7 @@ var DeviceTypesMaphikmicro = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "HM-TD8167-100C4F": {
@@ -3604,7 +3604,7 @@ var DeviceTypesMaphikmicro = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "HM-TD95C8-190ZK4FL": {
@@ -3641,7 +3641,7 @@ var DeviceTypesMaphikmicro = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "HM-TD95C8-300ZK4FL": {
@@ -3678,7 +3678,7 @@ var DeviceTypesMaphikmicro = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "HM-TD966A-1200ZK4F": {
@@ -4046,7 +4046,7 @@ var DeviceTypesMaphikmicro = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "HM-TX3840-15": {

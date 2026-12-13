@@ -5099,7 +5099,7 @@ var DeviceTypesMapbosch = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "NDN-265-PIO": {
@@ -5716,7 +5716,7 @@ var DeviceTypesMapbosch = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "NDS-5704-F360LE": {

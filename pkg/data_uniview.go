@@ -5426,7 +5426,7 @@ var DeviceTypesMapuniview = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "IPC264SA-AHDX4K-I1": {
@@ -5578,7 +5578,7 @@ var DeviceTypesMapuniview = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "IPC28184EA-ADX5K-F40-I1": {
@@ -5616,7 +5616,7 @@ var DeviceTypesMapuniview = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "IPC2A12LP-ADF40KC-4G-E": {
@@ -9030,7 +9030,7 @@ var DeviceTypesMapuniview = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "IPC3234SA-AHDZK-PI-I1": {
@@ -9448,7 +9448,7 @@ var DeviceTypesMapuniview = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "IPC3238SA-ADZK-PI-I2A": {
@@ -16915,7 +16915,7 @@ var DeviceTypesMapuniview = map[string]*DeviceData{
         InventoryItems: []InventoryItem{
         },
         Interfaces: []Interface{
-            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
     "IPC815SB-ADF14K-I0": {
@@ -17680,82 +17680,6 @@ var DeviceTypesMapuniview = map[string]*DeviceData{
         },
         Interfaces: []Interface{
             { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
-            { Name: "lte0", Label: "", Type: "lte", MgmtOnly: false },
-        },
-    },
-    "Uho-P2G-M3F4D-U": {
-        Manufacturer: "Uniview",
-        Model: "Uho-P2G-M3F4D-U",
-        Slug: "uniview-uho-p2g-m3f4d-u",
-        UHeight: 0,
-        PartNumber: "Uho-P2G-M3F4D-U",
-        IsFullDepth: false,
-        Airflow: "passive",
-        FrontImage: false,
-        RearImage: false,
-        SubdeviceRole: "",
-        Weight: 1060,
-        WeightUnit: "",
-        IsPowered: false,
-        ConsolePorts: []ConsolePort{
-        },
-        ConsoleServerPorts: []ConsoleServerPort{
-        },
-        PowerPorts: []PowerPort{
-            { Name: "DC IN", Label: "", Type: "dc-terminal", MaximumDraw: 0, AllocatedDraw: 0 },
-        },
-        PowerOutlets: []PowerOutlet{
-        },
-        FrontPorts: []FrontPort{
-        },
-        RearPorts: []RearPort{
-        },
-        ModuleBays: []ModuleBay{
-            { Name: "microSD", Label: "", Position: "microSD" },
-        },
-			  DeviceBays: []DeviceBay{
-        },
-        InventoryItems: []InventoryItem{
-        },
-        Interfaces: []Interface{
-            { Name: "lte0", Label: "", Type: "lte", MgmtOnly: false },
-        },
-    },
-    "Uho-P2G-M3F4DH-U": {
-        Manufacturer: "Uniview",
-        Model: "Uho-P2G-M3F4DH-U",
-        Slug: "uniview-uho-p2g-m3f4dh-u",
-        UHeight: 0,
-        PartNumber: "Uho-P2G-M3F4DH-U",
-        IsFullDepth: false,
-        Airflow: "passive",
-        FrontImage: false,
-        RearImage: false,
-        SubdeviceRole: "",
-        Weight: 940,
-        WeightUnit: "",
-        IsPowered: false,
-        ConsolePorts: []ConsolePort{
-        },
-        ConsoleServerPorts: []ConsoleServerPort{
-        },
-        PowerPorts: []PowerPort{
-            { Name: "DC IN", Label: "", Type: "dc-terminal", MaximumDraw: 0, AllocatedDraw: 0 },
-        },
-        PowerOutlets: []PowerOutlet{
-        },
-        FrontPorts: []FrontPort{
-        },
-        RearPorts: []RearPort{
-        },
-        ModuleBays: []ModuleBay{
-            { Name: "microSD", Label: "", Position: "microSD" },
-        },
-			  DeviceBays: []DeviceBay{
-        },
-        InventoryItems: []InventoryItem{
-        },
-        Interfaces: []Interface{
             { Name: "lte0", Label: "", Type: "lte", MgmtOnly: false },
         },
     },
