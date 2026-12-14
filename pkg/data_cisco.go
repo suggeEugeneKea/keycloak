@@ -48493,6 +48493,45 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "wlan4", Label: "", Type: "ieee802.15.1", MgmtOnly: false },
         },
     },
+    "Meraki MG52": {
+        Manufacturer: "Cisco",
+        Model: "Meraki MG52",
+        Slug: "cisco-meraki-mg52",
+        UHeight: 0,
+        PartNumber: "MG52-HW",
+        IsFullDepth: false,
+        Airflow: "",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 0.56,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "DC", Label: "", Type: "dc-terminal", MaximumDraw: 16, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "Port 1", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "Port 2", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "Cellular", Label: "", Type: "5g", MgmtOnly: false },
+        },
+    },
     "Meraki MR16": {
         Manufacturer: "Cisco",
         Model: "Meraki MR16",
@@ -48684,6 +48723,51 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "main", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "wlan0", Label: "", Type: "ieee802.11n", MgmtOnly: false },
             { Name: "wlan1", Label: "", Type: "ieee802.11ac", MgmtOnly: false },
+        },
+    },
+    "Meraki MR36H": {
+        Manufacturer: "Cisco",
+        Model: "Meraki MR36H",
+        Slug: "cisco-meraki-mr36h",
+        UHeight: 0,
+        PartNumber: "MR36H-HW",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 492,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+            { Name: "Passthrough", Label: "", Type: "8p8c", RearPort: "", RearPortPosition: 0 },
+        },
+        RearPorts: []RearPort{
+            { Name: "Passthrough (rear)", Label: "", Type: "8p8c", Positions: 1, Poe: false },
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "main", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "lan1", Label: "1", Type: "1000base-t", MgmtOnly: false },
+            { Name: "lan2", Label: "2", Type: "1000base-t", MgmtOnly: false },
+            { Name: "lan3", Label: "3", Type: "1000base-t", MgmtOnly: false },
+            { Name: "wlan0", Label: "", Type: "ieee802.11ax", MgmtOnly: false },
+            { Name: "wlan1", Label: "", Type: "ieee802.11ax", MgmtOnly: false },
+            { Name: "wlan2", Label: "", Type: "other-wireless", MgmtOnly: false },
+            { Name: "wlan3", Label: "", Type: "ieee802.15.1", MgmtOnly: false },
         },
     },
     "Meraki MR42": {
@@ -50480,6 +50564,52 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "SFP2", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
         },
     },
+    "Meraki MS130R-8P": {
+        Manufacturer: "Cisco",
+        Model: "Meraki MS130R-8P",
+        Slug: "cisco-meraki-ms130r-8p",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 0.96,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "DC", Label: "", Type: "dc-terminal", MaximumDraw: 257, AllocatedDraw: 12 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "Port 1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 5", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 6", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 7", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 8", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 9", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "Port 10", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+        },
+    },
     "Meraki MS150-24MP-4X": {
         Manufacturer: "Cisco",
         Model: "Meraki MS150-24MP-4X",
@@ -52157,6 +52287,76 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "Dedicated Stack Port 2", Label: "", Type: "40gbase-x-qsfpp", MgmtOnly: false },
         },
     },
+    "Meraki MS350-24X": {
+        Manufacturer: "Cisco",
+        Model: "Meraki MS350-24X",
+        Slug: "cisco-meraki-ms350-24x",
+        UHeight: 1,
+        PartNumber: "",
+        IsFullDepth: true,
+        Airflow: "",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 6.6,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "Fan 1", Label: "Fan 1", Position: "1" },
+            { Name: "Fan 2", Label: "Fan 2", Position: "2" },
+            { Name: "PSU 1", Label: "PSU 1", Position: "1" },
+            { Name: "PSU 2", Label: "PSU 2", Position: "2" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "Management", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "Port 1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 5", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 6", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 7", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 8", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 9", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 10", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 11", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 12", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 13", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 14", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 15", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 16", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 17", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 18", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 19", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 20", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 21", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 22", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 23", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 24", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 25", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "Port 26", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "Port 27", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "Port 28", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "Dedicated Stack Port 1", Label: "", Type: "40gbase-x-qsfpp", MgmtOnly: false },
+            { Name: "Dedicated Stack Port 2", Label: "", Type: "40gbase-x-qsfpp", MgmtOnly: false },
+        },
+    },
     "Meraki MS350-48FP": {
         Manufacturer: "Cisco",
         Model: "Meraki MS350-48FP",
@@ -52338,6 +52538,103 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "Port 52", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
             { Name: "Dedicated Stack Port 1", Label: "", Type: "40gbase-x-qsfpp", MgmtOnly: false },
             { Name: "Dedicated Stack Port 2", Label: "", Type: "40gbase-x-qsfpp", MgmtOnly: false },
+        },
+    },
+    "Meraki MS355-48X": {
+        Manufacturer: "Cisco",
+        Model: "Meraki MS355-48X",
+        Slug: "cisco-meraki-ms355-48x",
+        UHeight: 1,
+        PartNumber: "",
+        IsFullDepth: true,
+        Airflow: "",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 7.28,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "Fan 1", Label: "Fan 1", Position: "1" },
+            { Name: "Fan 2", Label: "Fan 2", Position: "2" },
+            { Name: "Fan 3", Label: "Fan 3", Position: "3" },
+            { Name: "PSU 1", Label: "PSU 1", Position: "1" },
+            { Name: "PSU 2", Label: "PSU 2", Position: "2" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "Management", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "Port 1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 5", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 6", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 7", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 8", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 9", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 10", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 11", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 12", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 13", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 14", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 15", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 16", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 17", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 18", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 19", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 20", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 21", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 22", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 23", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 24", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 25", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 26", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 27", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 28", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 29", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 30", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 31", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 32", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 33", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 34", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 35", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 36", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 37", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 38", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 39", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 40", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 41", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 42", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 43", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 44", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 45", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 46", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 47", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 48", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "Port 49", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "Port 50", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "Port 51", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "Port 52", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "Port 53", Label: "", Type: "40gbase-x-qsfpp", MgmtOnly: false },
+            { Name: "Port 54", Label: "", Type: "40gbase-x-qsfpp", MgmtOnly: false },
+            { Name: "Dedicated Stack Port 1", Label: "", Type: "100gbase-x-qsfp28", MgmtOnly: false },
+            { Name: "Dedicated Stack Port 2", Label: "", Type: "100gbase-x-qsfp28", MgmtOnly: false },
         },
     },
     "Meraki MS390-24UX": {
@@ -53123,6 +53420,45 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
         },
         Interfaces: []Interface{
             { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
+    "Meraki MV2": {
+        Manufacturer: "Cisco",
+        Model: "Meraki MV2",
+        Slug: "cisco-meraki-mv2",
+        UHeight: 0,
+        PartNumber: "MV2-HW",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 464,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "USB-C", Label: "", Type: "usb-c", MaximumDraw: 10, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "wlan0", Label: "", Type: "ieee802.11n", MgmtOnly: false },
+            { Name: "wlan1", Label: "", Type: "ieee802.11ac", MgmtOnly: false },
+            { Name: "wlan2", Label: "", Type: "ieee802.15.1", MgmtOnly: false },
         },
     },
     "Meraki MV21": {
@@ -54181,6 +54517,48 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "Port 26", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
         },
     },
+    "Meraki MX64W": {
+        Manufacturer: "Cisco",
+        Model: "Meraki MX64W",
+        Slug: "cisco-meraki-mx64w",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 0.7,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "DC", Label: "", Type: "dc-terminal", MaximumDraw: 13, AllocatedDraw: 6 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "Internet 1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Port 5", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "wlan0", Label: "", Type: "ieee802.11ac", MgmtOnly: false },
+        },
+    },
     "Meraki MX67": {
         Manufacturer: "Cisco",
         Model: "Meraki MX67",
@@ -54657,6 +55035,48 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "Port 8", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "Port 9", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
             { Name: "Port 10", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+        },
+    },
+    "Meraki Z3": {
+        Manufacturer: "Cisco",
+        Model: "Meraki Z3",
+        Slug: "cisco-meraki-z3",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 386,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "DC", Label: "", Type: "dc-terminal", MaximumDraw: 25, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "Internet 1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "LAN 1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "LAN 2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "LAN 3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "LAN 4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "wlan0", Label: "", Type: "ieee802.11ac", MgmtOnly: false },
         },
     },
     "Meraki Z4": {

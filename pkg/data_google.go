@@ -2,6 +2,80 @@
 package devices
 
 var DeviceTypesMapgoogle = map[string]*DeviceData{
+    "Nest Cam (Wired, 2nd Gen)": {
+        Manufacturer: "Google",
+        Model: "Nest Cam (Wired, 2nd Gen)",
+        Slug: "google-nest-cam-wired-2nd-gen",
+        UHeight: 0,
+        PartNumber: "Nest Cam (Wired, 2nd Gen)",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 0,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "USB IN", Label: "", Type: "usb-c", MaximumDraw: 0, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+        },
+    },
+    "Nest Cam Indoor (Wired, 3rd Gen)": {
+        Manufacturer: "Google",
+        Model: "Nest Cam Indoor (Wired, 3rd Gen)",
+        Slug: "google-nest-cam-indoor-wired-3rd-gen",
+        UHeight: 0,
+        PartNumber: "Nest Cam Indoor (Wired, 3rd Gen)",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 0,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "USB IN", Label: "", Type: "usb-c", MaximumDraw: 0, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "eth0", Label: "", Type: "100base-tx", MgmtOnly: false },
+        },
+    },
     "Nest WiFi Pro 6E": {
         Manufacturer: "Google",
         Model: "Nest WiFi Pro 6E",

@@ -133,6 +133,52 @@ var DeviceTypesMapteltonika = map[string]*DeviceData{
             { Name: "gnss_0", Label: "", Type: "other", MgmtOnly: false },
         },
     },
+    "RUTX50": {
+        Manufacturer: "Teltonika",
+        Model: "RUTX50",
+        Slug: "teltonika-rutx50",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 532,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS0", Label: "", Type: "dc-terminal", MaximumDraw: 18, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "lan1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "lan2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "lan3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "lan4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "wan", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "mob1s1a1", Label: "", Type: "5g", MgmtOnly: false },
+            { Name: "mob1s2a1", Label: "", Type: "5g", MgmtOnly: false },
+            { Name: "wlan0", Label: "", Type: "ieee802.11n", MgmtOnly: false },
+            { Name: "wlan1", Label: "", Type: "ieee802.11ac", MgmtOnly: false },
+            { Name: "gnss_0", Label: "", Type: "other", MgmtOnly: false },
+        },
+    },
     "TRB140": {
         Manufacturer: "Teltonika",
         Model: "TRB140",
