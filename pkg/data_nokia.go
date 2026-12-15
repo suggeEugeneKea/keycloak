@@ -3157,4 +3157,42 @@ var DeviceTypesMapnokia = map[string]*DeviceData{
             { Name: "eth1", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
+    "G-010G-Q": {
+        Manufacturer: "Nokia",
+        Model: "G-010G-Q",
+        Slug: "nokia-g-010g-q",
+        UHeight: 0,
+        PartNumber: "3FE47211EBAA",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: true,
+        RearImage: true,
+        SubdeviceRole: "",
+        Weight: 0.1,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PWR", Label: "", Type: "dc-terminal", MaximumDraw: 4, AllocatedDraw: 3 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "OPTICAL", Label: "", Type: "gpon", MgmtOnly: false },
+            { Name: "GE", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
 }
