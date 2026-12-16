@@ -2,17 +2,58 @@
 package devices
 
 var DeviceTypesMaplifesafety_power = map[string]*DeviceData{
+    "E4": {
+        Manufacturer: "LifeSafety Power",
+        Model: "E4",
+        Slug: "lifesafety-power-e4",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "parent",
+        Weight: 30,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "PSU", Label: "", Position: "PSU" },
+        },
+			  DeviceBays: []DeviceBay{
+            { Name: "Controller 1", Label: "" },
+            { Name: "Controller 2", Label: "" },
+            { Name: "Controller 3", Label: "" },
+            { Name: "Controller 4", Label: "" },
+            { Name: "Network Connectivity Module", Label: "" },
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+        },
+    },
     "NetLink Connect": {
         Manufacturer: "LifeSafety Power",
         Model: "NetLink Connect",
         Slug: "lifesafety-power-nlc",
-        UHeight: 1,
+        UHeight: 0,
         PartNumber: "NLC",
         IsFullDepth: false,
         Airflow: "passive",
         FrontImage: false,
         RearImage: false,
-        SubdeviceRole: "",
+        SubdeviceRole: "child",
         Weight: 113,
         WeightUnit: "",
         IsPowered: false,
