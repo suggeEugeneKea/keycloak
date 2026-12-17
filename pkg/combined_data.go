@@ -353,6 +353,7 @@ var DeviceTypesMap = map[string]map[string]*DeviceData{
     "Reolink": DeviceTypesMapreolink,
     "Resideo": DeviceTypesMapresideo,
     "Revodata": DeviceTypesMaprevodata,
+    "Revotech": DeviceTypesMaprevotech,
     "Rhombus": DeviceTypesMaprhombus,
     "Ribbon Communications": DeviceTypesMapribbon_communications,
     "Ricoh": DeviceTypesMapricoh,

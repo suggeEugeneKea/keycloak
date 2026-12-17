@@ -43991,6 +43991,47 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise", MgmtOnly: false },
         },
     },
+    "IR1101-K9": {
+        Manufacturer: "Cisco",
+        Model: "IR1101-K9",
+        Slug: "cisco-ir1101-k9",
+        UHeight: 0,
+        PartNumber: "IR1101-K9",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1.02,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "con0", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PWR", Label: "", Type: "dc-terminal", MaximumDraw: 0, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "Expansion Module", Label: "", Position: "1" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "GigabitEthernet0/0/0", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "GigabitEthernet0/0/1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "Cellular0/1/0", Label: "", Type: "lte", MgmtOnly: false },
+        },
+    },
     "IR1833-K9": {
         Manufacturer: "Cisco",
         Model: "IR1833-K9",
