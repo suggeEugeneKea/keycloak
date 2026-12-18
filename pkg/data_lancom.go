@@ -682,6 +682,59 @@ var DeviceTypesMaplancom = map[string]*DeviceData{
             { Name: "WAN 2", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
+    "1906VA": {
+        Manufacturer: "LANCOM",
+        Model: "1906VA",
+        Slug: "lancom-1906va",
+        UHeight: 1,
+        PartNumber: "62095",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 2.5,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "COM", Type: "rj-45", Label: "", Poe: false },
+            { Name: "USB", Type: "usb-a", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "iec-60320-c14", MaximumDraw: 23, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "VDSL 1", Label: "", Type: "other", MgmtOnly: false },
+            { Name: "VDSL 2", Label: "", Type: "other", MgmtOnly: false },
+            { Name: "WAN 1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "WAN 1 (SFP)", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "WAN 2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ETH-1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ETH-2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ETH-3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ETH-4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "ANALOG-1", Label: "", Type: "other", MgmtOnly: false },
+            { Name: "ANALOG-2", Label: "", Type: "other", MgmtOnly: false },
+            { Name: "ANALOG-3", Label: "", Type: "other", MgmtOnly: false },
+            { Name: "ANALOG-4", Label: "", Type: "other", MgmtOnly: false },
+            { Name: "ISDN-1 (TE/NT)", Label: "", Type: "other", MgmtOnly: false },
+            { Name: "ISDN-2 (NT)", Label: "", Type: "other", MgmtOnly: false },
+        },
+    },
     "1926VAG": {
         Manufacturer: "LANCOM",
         Model: "1926VAG",
