@@ -876,6 +876,43 @@ var DeviceTypesMaphp = map[string]*DeviceData{
             { Name: "ETH-1", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
+    "ProDesk 600 G6 PD DM": {
+        Manufacturer: "HP",
+        Model: "ProDesk 600 G6 PD DM",
+        Slug: "hp-prodesk-600-g6-pd-dm",
+        UHeight: 0,
+        PartNumber: "6D337EA",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 1.25,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PSU", Label: "", Type: "dc-terminal", MaximumDraw: 65, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "ETH-1", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
     "ProMini 400 G9": {
         Manufacturer: "HP",
         Model: "ProMini 400 G9",
