@@ -224,4 +224,46 @@ var DeviceTypesMapasus = map[string]*DeviceData{
             { Name: "MGMT", Label: "", Type: "1000base-t", MgmtOnly: true },
         },
     },
+    "WL-500gP": {
+        Manufacturer: "ASUS",
+        Model: "WL-500gP",
+        Slug: "asus-wl-500gp",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 0.3,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PS1", Label: "", Type: "dc-terminal", MaximumDraw: 10, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "wan", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "lan1", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "lan2", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "lan3", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "lan4", Label: "", Type: "100base-tx", MgmtOnly: false },
+            { Name: "wlan0", Label: "", Type: "ieee802.11n", MgmtOnly: false },
+        },
+    },
 }
