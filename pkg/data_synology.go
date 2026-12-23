@@ -566,7 +566,7 @@ var DeviceTypesMapsynology = map[string]*DeviceData{
         ConsoleServerPorts: []ConsoleServerPort{
         },
         PowerPorts: []PowerPort{
-            { Name: "PSU", Label: "", Type: "iec-60320-c14", MaximumDraw: 0, AllocatedDraw: 0 },
+            { Name: "PSU", Label: "", Type: "iec-60320-c14", MaximumDraw: 250, AllocatedDraw: 0 },
         },
         PowerOutlets: []PowerOutlet{
         },
@@ -575,6 +575,46 @@ var DeviceTypesMapsynology = map[string]*DeviceData{
         RearPorts: []RearPort{
         },
         ModuleBays: []ModuleBay{
+            { Name: "PCIe Slot 1", Label: "", Position: "1" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "LAN 1", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "LAN 2", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+        },
+    },
+    "DS1825neo&#43;": {
+        Manufacturer: "Synology",
+        Model: "DS1825neo&#43;",
+        Slug: "synology-ds1825neo-plus",
+        UHeight: 0,
+        PartNumber: "DS1825neo&#43;",
+        IsFullDepth: false,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 6,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PSU", Label: "", Type: "iec-60320-c14", MaximumDraw: 250, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "PCIe Slot 1", Label: "", Position: "1" },
         },
 			  DeviceBays: []DeviceBay{
         },

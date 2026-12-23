@@ -40,4 +40,44 @@ var DeviceTypesMapgenexis = map[string]*DeviceData{
             { Name: "LAN", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
+    "Pulse EX400": {
+        Manufacturer: "Genexis",
+        Model: "Pulse EX400",
+        Slug: "genexis-pulse-ex400",
+        UHeight: 0,
+        PartNumber: "Pulse EX400",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 190,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "Power", Label: "", Type: "dc-terminal", MaximumDraw: 24, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "WAN", Label: "WAN", Type: "1000base-t", MgmtOnly: false },
+            { Name: "LAN", Label: "LAN", Type: "1000base-t", MgmtOnly: false },
+            { Name: "WiFi 5GHz", Label: "", Type: "ieee802.11ac", MgmtOnly: false },
+            { Name: "WiFi 2.4GHz", Label: "", Type: "ieee802.11n", MgmtOnly: false },
+        },
+    },
 }

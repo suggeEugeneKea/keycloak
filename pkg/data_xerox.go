@@ -39,6 +39,45 @@ var DeviceTypesMapxerox = map[string]*DeviceData{
             { Name: "eth", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
+    "C303a": {
+        Manufacturer: "Xerox",
+        Model: "C303a",
+        Slug: "xerox-c303a",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 19.8,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PSU", Label: "", Type: "iec-60320-c14", MaximumDraw: 0, AllocatedDraw: 436 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+            { Name: "USB", Label: "", Type: "usb-b", Positions: 1, Poe: false },
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "eth", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "wifi", Label: "", Type: "ieee802.11ac", MgmtOnly: false },
+        },
+    },
     "WorkCentre 7845": {
         Manufacturer: "Xerox",
         Model: "WorkCentre 7845",
