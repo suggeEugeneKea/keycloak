@@ -282,6 +282,7 @@ var DeviceTypesMap = map[string]map[string]*DeviceData{
     "NOVUS": DeviceTypesMapnovus,
     "Nabu Casa": DeviceTypesMapnabu_casa,
     "Nateks": DeviceTypesMapnateks,
+    "NavePoint": DeviceTypesMapnavepoint,
     "Neousys": DeviceTypesMapneousys,
     "NetApp": DeviceTypesMapnetapp,
     "NetPing": DeviceTypesMapnetping,

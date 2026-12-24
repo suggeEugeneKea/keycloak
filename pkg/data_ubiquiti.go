@@ -2707,6 +2707,43 @@ var DeviceTypesMapubiquiti = map[string]*DeviceData{
         Interfaces: []Interface{
         },
     },
+    "IsoStation 5AC": {
+        Manufacturer: "Ubiquiti",
+        Model: "IsoStation 5AC",
+        Slug: "ubiquiti-is-5ac",
+        UHeight: 0,
+        PartNumber: "IS-5AC",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 408,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "eth0", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "wlan0", Label: "", Type: "ieee802.11ac", MgmtOnly: false },
+        },
+    },
     "LiteAP 120": {
         Manufacturer: "Ubiquiti",
         Model: "LiteAP 120",
@@ -4669,6 +4706,54 @@ var DeviceTypesMapubiquiti = map[string]*DeviceData{
             { Name: "Wlan 4", Label: "", Type: "ieee802.11be", MgmtOnly: false },
         },
     },
+    "UISP Console": {
+        Manufacturer: "Ubiquiti",
+        Model: "UISP Console",
+        Slug: "ubiquiti-uisp-console",
+        UHeight: 0,
+        PartNumber: "UISP-Console",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1.5,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "DC", Label: "", Type: "dc-terminal", MaximumDraw: 30, AllocatedDraw: 0 },
+            { Name: "Power TransPort", Label: "", Type: "dc-terminal", MaximumDraw: 30, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "eth0", Label: "1", Type: "1000base-t", MgmtOnly: false },
+            { Name: "eth1", Label: "2", Type: "1000base-t", MgmtOnly: false },
+            { Name: "eth2", Label: "3", Type: "1000base-t", MgmtOnly: false },
+            { Name: "eth3", Label: "4", Type: "1000base-t", MgmtOnly: false },
+            { Name: "eth4", Label: "5", Type: "1000base-t", MgmtOnly: false },
+            { Name: "eth5", Label: "6", Type: "1000base-t", MgmtOnly: false },
+            { Name: "eth6", Label: "7", Type: "1000base-t", MgmtOnly: false },
+            { Name: "eth7", Label: "8", Type: "1000base-t", MgmtOnly: false },
+            { Name: "eth8", Label: "9", Type: "1000base-t", MgmtOnly: false },
+            { Name: "eth9", Label: "10", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "eth10", Label: "11", Type: "10gbase-x-sfpp", MgmtOnly: false },
+        },
+    },
     "UISP Router": {
         Manufacturer: "Ubiquiti",
         Model: "UISP Router",
@@ -4712,6 +4797,51 @@ var DeviceTypesMapubiquiti = map[string]*DeviceData{
             { Name: "eth6", Label: "7", Type: "1000base-t", MgmtOnly: false },
             { Name: "eth7", Label: "8", Type: "1000base-t", MgmtOnly: false },
             { Name: "eth8", Label: "9", Type: "1000base-x-sfp", MgmtOnly: false },
+        },
+    },
+    "UISP Switch": {
+        Manufacturer: "Ubiquiti",
+        Model: "UISP Switch",
+        Slug: "ubiquiti-uisp-s",
+        UHeight: 0,
+        PartNumber: "UISP-S",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 610,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "DC", Label: "", Type: "dc-terminal", MaximumDraw: 118, AllocatedDraw: 8 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "port1", Label: "1", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port2", Label: "2", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port3", Label: "3", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port4", Label: "4", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port5", Label: "5", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port6", Label: "6", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port7", Label: "7", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port8", Label: "8", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port9", Label: "9", Type: "1000base-x-sfp", MgmtOnly: false },
         },
     },
     "UISP Wave LR": {
