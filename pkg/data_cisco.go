@@ -6219,7 +6219,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "TwentyFiveGigE{vc_position:1}/0/12", Label: "", Type: "25gbase-x-sfp28", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-24HX": {
@@ -6290,7 +6290,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "TenGigabitEthernet{vc_position:1}/0/24", Label: "", Type: "10gbase-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-24P": {
@@ -6361,7 +6361,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "GigabitEthernet{vc_position:1}/0/24", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-24S": {
@@ -6432,7 +6432,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "GigabitEthernet{vc_position:1}/0/24", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-24T": {
@@ -6503,7 +6503,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "GigabitEthernet{vc_position:1}/0/24", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-24U": {
@@ -6574,7 +6574,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "GigabitEthernet{vc_position:1}/0/24", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-24Y": {
@@ -6645,7 +6645,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "TwentyFiveGigE{vc_position:1}/0/24", Label: "", Type: "25gbase-x-sfp28", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-48HM": {
@@ -6740,7 +6740,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "TwoGigabitEthernet{vc_position:1}/0/48", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-48HX": {
@@ -6835,7 +6835,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "TenGigabitEthernet{vc_position:1}/0/48", Label: "", Type: "10gbase-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-48HXG": {
@@ -6930,7 +6930,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "TenGigabitEthernet{vc_position:1}/0/48", Label: "", Type: "10gbase-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-48HXN": {
@@ -7025,7 +7025,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "TenGigabitEthernet{vc_position:1}/0/48", Label: "", Type: "10gbase-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-48P": {
@@ -7120,7 +7120,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "GigabitEthernet{vc_position:1}/0/48", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-48S": {
@@ -7215,7 +7215,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "GigabitEthernet{vc_position:1}/0/48", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-48T": {
@@ -7310,7 +7310,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "GigabitEthernet{vc_position:1}/0/48", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-48TX": {
@@ -7405,7 +7405,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "TenGigabitEthernet{vc_position:1}/0/48", Label: "", Type: "10gbase-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "C9350-48U": {
@@ -7500,7 +7500,7 @@ var DeviceTypesMapcisco = map[string]*DeviceData{
             { Name: "GigabitEthernet{vc_position:1}/0/48", Label: "", Type: "1000base-t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/1", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
             { Name: "StackPort{vc_position:1}/2", Label: "", Type: "cisco-stackwise-1t", MgmtOnly: false },
-            { Name: "GigabitEthernet0/0", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "GigabitEthernet0/0", Label: "", Type: "2.5gbase-t", MgmtOnly: true },
         },
     },
     "CATALYST 3850 48PT 12 MGIG&#43;36 GIG UPOE": {

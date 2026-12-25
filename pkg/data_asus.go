@@ -53,6 +53,54 @@ var DeviceTypesMapasus = map[string]*DeviceData{
             { Name: "DM_LAN1", Label: "DM LAN", Type: "1000base-t", MgmtOnly: true },
         },
     },
+    "PRIME Z590-P WIFI": {
+        Manufacturer: "ASUS",
+        Model: "PRIME Z590-P WIFI",
+        Slug: "asus-prime-z590-p-wifi",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 0,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "LGA1200", Label: "", Position: "LGA1200" },
+            { Name: "DIMM_A1", Label: "", Position: "DIMM_A1" },
+            { Name: "DIMM_A2", Label: "", Position: "DIMM_A2" },
+            { Name: "DIMM_B1", Label: "", Position: "DIMM_B1" },
+            { Name: "DIMM_B2", Label: "", Position: "DIMM_B2" },
+            { Name: "PCIEX16_1", Label: "", Position: "PCIEX16_1" },
+            { Name: "PCIEX16_2", Label: "", Position: "PCIEX16_2" },
+            { Name: "PCIEX1_1", Label: "", Position: "PCIEX1_1" },
+            { Name: "PCIEX1_2", Label: "", Position: "PCIEX1_2" },
+            { Name: "M.2_1", Label: "", Position: "M.2_1" },
+            { Name: "M.2_2", Label: "", Position: "M.2_2" },
+            { Name: "M.2_3", Label: "", Position: "M.2_3" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "LAN", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+        },
+    },
     "Pro WS X570-ACE": {
         Manufacturer: "ASUS",
         Model: "Pro WS X570-ACE",

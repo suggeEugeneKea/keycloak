@@ -472,6 +472,48 @@ var DeviceTypesMapdell = map[string]*DeviceData{
             { Name: "Gig-E 1", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
+    "OptiPlex 7070 Micro": {
+        Manufacturer: "Dell",
+        Model: "OptiPlex 7070 Micro",
+        Slug: "dell-optiplex-7070-micro",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 1.18,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "CPU", Label: "", Position: "CPU" },
+            { Name: "DIMM1", Label: "", Position: "DIMM1" },
+            { Name: "DIMM2", Label: "", Position: "DIMM2" },
+            { Name: "M.2 SSD", Label: "", Position: "M.2 SSD" },
+            { Name: "M.2 WLAN", Label: "", Position: "M.2 WLAN" },
+            { Name: "HDD", Label: "", Position: "HDD" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "LAN", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
     "OptiPlex SFF 7010": {
         Manufacturer: "Dell",
         Model: "OptiPlex SFF 7010",
@@ -1749,6 +1791,155 @@ var DeviceTypesMapdell = map[string]*DeviceData{
         },
         Interfaces: []Interface{
             { Name: "iDRAC", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
+    "PowerEdge C6600": {
+        Manufacturer: "Dell",
+        Model: "PowerEdge C6600",
+        Slug: "dell-poweredge-c6600",
+        UHeight: 2,
+        PartNumber: "",
+        IsFullDepth: true,
+        Airflow: "front-to-rear",
+        FrontImage: true,
+        RearImage: true,
+        SubdeviceRole: "parent",
+        Weight: 16,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "PSU 1", Label: "", Position: "1" },
+            { Name: "PSU 2", Label: "", Position: "2" },
+            { Name: "Front backplane", Label: "", Position: "BP" },
+        },
+			  DeviceBays: []DeviceBay{
+            { Name: "1", Label: "Sled 1" },
+            { Name: "2", Label: "Sled 2" },
+            { Name: "3", Label: "Sled 3" },
+            { Name: "4", Label: "Sled 4" },
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+        },
+    },
+    "PowerEdge C6615": {
+        Manufacturer: "Dell",
+        Model: "PowerEdge C6615",
+        Slug: "dell-poweredge-c6615",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: true,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 3.7,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "iDRAC Direct", Type: "usb-micro-b", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "CPU1", Label: "", Position: "CPU1" },
+            { Name: "DIMM A1", Label: "", Position: "A1" },
+            { Name: "DIMM A2", Label: "", Position: "A2" },
+            { Name: "DIMM A3", Label: "", Position: "A3" },
+            { Name: "DIMM A4", Label: "", Position: "A4" },
+            { Name: "DIMM A5", Label: "", Position: "A5" },
+            { Name: "DIMM A6", Label: "", Position: "A6" },
+            { Name: "PCIe slot 1", Label: "", Position: "1" },
+            { Name: "PCIe slot 2", Label: "", Position: "2" },
+            { Name: "OCP 3.0 slot", Label: "", Position: "OCP" },
+            { Name: "BOSS-N1", Label: "", Position: "BOSS" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "iDRAC", Label: "", Type: "1000base-t", MgmtOnly: true },
+        },
+    },
+    "PowerEdge C6620": {
+        Manufacturer: "Dell",
+        Model: "PowerEdge C6620",
+        Slug: "dell-poweredge-c6620",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: true,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 5.1,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "iDRAC Direct", Type: "usb-micro-b", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "CPU1", Label: "", Position: "CPU1" },
+            { Name: "CPU2", Label: "", Position: "CPU2" },
+            { Name: "DIMM A1", Label: "", Position: "A1" },
+            { Name: "DIMM A2", Label: "", Position: "A2" },
+            { Name: "DIMM A3", Label: "", Position: "A3" },
+            { Name: "DIMM A4", Label: "", Position: "A4" },
+            { Name: "DIMM A5", Label: "", Position: "A5" },
+            { Name: "DIMM A6", Label: "", Position: "A6" },
+            { Name: "DIMM A7", Label: "", Position: "A7" },
+            { Name: "DIMM A8", Label: "", Position: "A8" },
+            { Name: "DIMM B1", Label: "", Position: "B1" },
+            { Name: "DIMM B2", Label: "", Position: "B2" },
+            { Name: "DIMM B3", Label: "", Position: "B3" },
+            { Name: "DIMM B4", Label: "", Position: "B4" },
+            { Name: "DIMM B5", Label: "", Position: "B5" },
+            { Name: "DIMM B6", Label: "", Position: "B6" },
+            { Name: "DIMM B7", Label: "", Position: "B7" },
+            { Name: "DIMM B8", Label: "", Position: "B8" },
+            { Name: "PCIe slot 1", Label: "", Position: "1" },
+            { Name: "PCIe slot 2", Label: "", Position: "2" },
+            { Name: "OCP 3.0 slot", Label: "", Position: "3" },
+            { Name: "BOSS-N1", Label: "", Position: "BOSS" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "iDRAC", Label: "", Type: "1000base-t", MgmtOnly: true },
         },
     },
     "PowerEdge FC430": {

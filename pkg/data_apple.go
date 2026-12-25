@@ -351,7 +351,7 @@ var DeviceTypesMapapple = map[string]*DeviceData{
         UHeight: 0,
         PartNumber: "A1993",
         IsFullDepth: false,
-        Airflow: "passive",
+        Airflow: "",
         FrontImage: false,
         RearImage: false,
         SubdeviceRole: "",
@@ -372,6 +372,8 @@ var DeviceTypesMapapple = map[string]*DeviceData{
         RearPorts: []RearPort{
         },
         ModuleBays: []ModuleBay{
+            { Name: "SO-DIMM 1", Label: "", Position: "1" },
+            { Name: "SO-DIMM 2", Label: "", Position: "2" },
         },
 			  DeviceBays: []DeviceBay{
         },
