@@ -88,6 +88,67 @@ var DeviceTypesMaptelcord = map[string]*DeviceData{
         Interfaces: []Interface{
         },
     },
+    "OK-4K-6QLC-U-2MPO-A-SM-BK": {
+        Manufacturer: "Telcord",
+        Model: "OK-4K-6QLC-U-2MPO-A-SM-BK",
+        Slug: "telcord-ok-4k-6qlc-u-2mpo-a-sm-bk",
+        UHeight: 0,
+        PartNumber: "",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 342,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+            { Name: "Port q1p1", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q1p2", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q1p3", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q1p4", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q2p1", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q2p2", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q2p3", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q2p4", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q3p1", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q3p2", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q3p3", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q3p4", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q4p1", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q4p2", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q4p3", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q4p4", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q5p1", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q5p2", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q5p3", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q5p4", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q6p1", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q6p2", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q6p3", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+            { Name: "Port q6p4", Label: "", Type: "lc", RearPort: "", RearPortPosition: 0 },
+        },
+        RearPorts: []RearPort{
+            { Name: "Port 1", Label: "", Type: "mpo", Positions: 12, Poe: false },
+            { Name: "Port 2", Label: "", Type: "mpo", Positions: 12, Poe: false },
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+        },
+    },
     "OK-4K-6QLC_U-2MPO_U-MM504-BK": {
         Manufacturer: "Telcord",
         Model: "OK-4K-6QLC_U-2MPO_U-MM504-BK",

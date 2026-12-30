@@ -126,6 +126,69 @@ var DeviceTypesMapfortinet = map[string]*DeviceData{
             { Name: "GbESfpDMZInerface2", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
         },
     },
+    "FortiADC 2000F": {
+        Manufacturer: "Fortinet",
+        Model: "FortiADC 2000F",
+        Slug: "fortinet-fad-2000f",
+        UHeight: 1,
+        PartNumber: "FAD-2000F",
+        IsFullDepth: false,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 10.3,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "PS1", Label: "", Position: "1" },
+            { Name: "PS2", Label: "", Position: "2" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "mgmt", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "port1", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port2", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port3", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port4", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port5", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port6", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port7", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port8", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port9", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port10", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port11", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port12", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port13", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port14", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port15", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port16", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port17", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "port18", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "port19", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "port20", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "port21", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "port22", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "port23", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+            { Name: "port24", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
+        },
+    },
     "FortiADC 2200F": {
         Manufacturer: "Fortinet",
         Model: "FortiADC 2200F",
@@ -7393,6 +7456,92 @@ var DeviceTypesMapfortinet = map[string]*DeviceData{
             { Name: "port18", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
         },
     },
+    "FortiMail 2000E": {
+        Manufacturer: "Fortinet",
+        Model: "FortiMail 2000E",
+        Slug: "fortinet-fml-2000e",
+        UHeight: 2,
+        PartNumber: "FML-2000E",
+        IsFullDepth: true,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 14.5,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "de-9", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "PS1", Label: "", Position: "1" },
+            { Name: "PS2", Label: "", Position: "2" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "IPMI", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "port1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port5", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port6", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+        },
+    },
+    "FortiMail 200F": {
+        Manufacturer: "Fortinet",
+        Model: "FortiMail 200F",
+        Slug: "fortinet-fml-200f",
+        UHeight: 1,
+        PartNumber: "FML-200F",
+        IsFullDepth: false,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 5.4,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PSU", Label: "", Type: "iec-60320-c14", MaximumDraw: 62, AllocatedDraw: 51 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "port1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port4", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
     "FortiProxy 4000G": {
         Manufacturer: "Fortinet",
         Model: "FortiProxy 4000G",
@@ -7548,6 +7697,94 @@ var DeviceTypesMapfortinet = map[string]*DeviceData{
         PowerPorts: []PowerPort{
             { Name: "PS1", Label: "", Type: "iec-60320-c14", MaximumDraw: 0, AllocatedDraw: 0 },
             { Name: "PS2", Label: "", Type: "iec-60320-c14", MaximumDraw: 0, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "port1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port4", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
+    "FortiSandbox 1000F": {
+        Manufacturer: "Fortinet",
+        Model: "FortiSandbox 1000F",
+        Slug: "fortinet-fsa-1000f",
+        UHeight: 1,
+        PartNumber: "FSA-1000F",
+        IsFullDepth: true,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 11.34,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "PS1", Label: "", Position: "1" },
+            { Name: "PS2", Label: "", Position: "2" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "MGMT", Label: "", Type: "1000base-t", MgmtOnly: true },
+            { Name: "port1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port2", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port3", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port4", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "port5", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port6", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port7", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+            { Name: "port8", Label: "", Type: "1000base-x-sfp", MgmtOnly: false },
+        },
+    },
+    "FortiSandbox 500F": {
+        Manufacturer: "Fortinet",
+        Model: "FortiSandbox 500F",
+        Slug: "fortinet-fsa-500f",
+        UHeight: 1,
+        PartNumber: "FSA-500F",
+        IsFullDepth: false,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 8.5,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+            { Name: "Console", Type: "rj-45", Label: "", Poe: false },
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PSU", Label: "", Type: "iec-60320-c14", MaximumDraw: 77, AllocatedDraw: 30 },
         },
         PowerOutlets: []PowerOutlet{
         },

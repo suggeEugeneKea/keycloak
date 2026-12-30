@@ -41,6 +41,7 @@ var DeviceTypesMap = map[string]map[string]*DeviceData{
     "Alpha": DeviceTypesMapalpha,
     "Alta Labs": DeviceTypesMapalta_labs,
     "Amcrest": DeviceTypesMapamcrest,
+    "American Dynamics": DeviceTypesMapamerican_dynamics,
     "Annke": DeviceTypesMapannke,
     "Anpviz": DeviceTypesMapanpviz,
     "Aoni": DeviceTypesMapaoni,
