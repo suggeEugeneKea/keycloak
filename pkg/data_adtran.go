@@ -206,6 +206,45 @@ var DeviceTypesMapadtran = map[string]*DeviceData{
             { Name: "GE", Label: "", Type: "1000base-t", MgmtOnly: false },
         },
     },
+    "SDX 632v": {
+        Manufacturer: "Adtran",
+        Model: "SDX 632v",
+        Slug: "adtran-sdx-632v",
+        UHeight: 0,
+        PartNumber: "1287843F1",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 0.75,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "12V DC", Label: "", Type: "dc-terminal", MaximumDraw: 0, AllocatedDraw: 0 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "XGS-PON", Label: "", Type: "xgs-pon", MgmtOnly: false },
+            { Name: "10GE", Label: "", Type: "10gbase-t", MgmtOnly: false },
+            { Name: "2.5GE", Label: "", Type: "2.5gbase-t", MgmtOnly: false },
+        },
+    },
     "Total Access 5000 23-Inch Chassis": {
         Manufacturer: "Adtran",
         Model: "Total Access 5000 23-Inch Chassis",
