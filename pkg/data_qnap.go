@@ -1743,6 +1743,45 @@ var DeviceTypesMapqnap = map[string]*DeviceData{
             { Name: "SFP&#43;1", Label: "", Type: "10gbase-x-sfpp", MgmtOnly: false },
         },
     },
+    "TS-864eU": {
+        Manufacturer: "QNAP",
+        Model: "TS-864eU",
+        Slug: "qnap-ts-864eu",
+        UHeight: 2,
+        PartNumber: "TS-864eU",
+        IsFullDepth: false,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 7.78,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PSU", Label: "", Type: "iec-60320-c14", MaximumDraw: 300, AllocatedDraw: 51 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "PCIe1", Label: "", Position: "PCIe1" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "eth0", Label: "1", Type: "2.5gbase-t", MgmtOnly: false },
+            { Name: "eth1", Label: "2", Type: "2.5gbase-t", MgmtOnly: false },
+        },
+    },
     "TS-873": {
         Manufacturer: "QNAP",
         Model: "TS-873",
