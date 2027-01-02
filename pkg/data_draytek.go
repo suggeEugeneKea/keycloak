@@ -2,6 +2,45 @@
 package devices
 
 var DeviceTypesMapdraytek = map[string]*DeviceData{
+    "Vigor167": {
+        Manufacturer: "Draytek",
+        Model: "Vigor167",
+        Slug: "draytek-vigor167",
+        UHeight: 0,
+        PartNumber: "V167-K",
+        IsFullDepth: false,
+        Airflow: "passive",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "",
+        Weight: 270,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+            { Name: "PWR", Label: "", Type: "dc-terminal", MaximumDraw: 5, AllocatedDraw: 5 },
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "wan1", Label: "", Type: "xdsl", MgmtOnly: false },
+            { Name: "lan1", Label: "", Type: "1000base-t", MgmtOnly: false },
+            { Name: "lan2", Label: "", Type: "1000base-t", MgmtOnly: false },
+        },
+    },
     "Vigor2860": {
         Manufacturer: "Draytek",
         Model: "Vigor2860",

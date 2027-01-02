@@ -385,6 +385,124 @@ var DeviceTypesMapsupermicro = map[string]*DeviceData{
         Interfaces: []Interface{
         },
     },
+    "AS-2115GT-HNTR": {
+        Manufacturer: "Supermicro",
+        Model: "AS-2115GT-HNTR",
+        Slug: "supermicro-as-2115gt-hntr",
+        UHeight: 0,
+        PartNumber: "AS-2115GT-HNTR",
+        IsFullDepth: true,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "child",
+        Weight: 0,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "CPU 1", Label: "", Position: "CPU 1" },
+            { Name: "CPU1 DIMM A1", Label: "", Position: "CPU1 DIMM A1" },
+            { Name: "CPU1 DIMM B1", Label: "", Position: "CPU1 DIMM B1" },
+            { Name: "CPU1 DIMM C1", Label: "", Position: "CPU1 DIMM C1" },
+            { Name: "CPU1 DIMM D1", Label: "", Position: "CPU1 DIMM D1" },
+            { Name: "CPU1 DIMM E1", Label: "", Position: "CPU1 DIMM E1" },
+            { Name: "CPU1 DIMM F1", Label: "", Position: "CPU1 DIMM F1" },
+            { Name: "CPU1 DIMM G1", Label: "", Position: "CPU1 DIMM G1" },
+            { Name: "CPU1 DIMM H1", Label: "", Position: "CPU1 DIMM H1" },
+            { Name: "CPU1 DIMM I1", Label: "", Position: "CPU1 DIMM I1" },
+            { Name: "CPU1 DIMM J1", Label: "", Position: "CPU1 DIMM J1" },
+            { Name: "CPU1 DIMM K1", Label: "", Position: "CPU1 DIMM K1" },
+            { Name: "CPU1 DIMM L1", Label: "", Position: "CPU1 DIMM L1" },
+            { Name: "AIOM 1", Label: "", Position: "AIOM 1" },
+            { Name: "AIOM 2", Label: "", Position: "AIOM 2" },
+            { Name: "M.2 1", Label: "", Position: "M.2 1" },
+            { Name: "M.2 2", Label: "", Position: "M.2 2" },
+        },
+			  DeviceBays: []DeviceBay{
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+            { Name: "IPMI", Label: "", Type: "1000base-t", MgmtOnly: true },
+        },
+    },
+    "AS-2115GT-HNTR-CHASSIS": {
+        Manufacturer: "Supermicro",
+        Model: "AS-2115GT-HNTR-CHASSIS",
+        Slug: "supermicro-as-2115gt-hntr-chassis",
+        UHeight: 2,
+        PartNumber: "CSE-GT214BC-R2K21BP",
+        IsFullDepth: true,
+        Airflow: "front-to-rear",
+        FrontImage: false,
+        RearImage: false,
+        SubdeviceRole: "parent",
+        Weight: 30.8,
+        WeightUnit: "",
+        IsPowered: false,
+        ConsolePorts: []ConsolePort{
+        },
+        ConsoleServerPorts: []ConsoleServerPort{
+        },
+        PowerPorts: []PowerPort{
+        },
+        PowerOutlets: []PowerOutlet{
+        },
+        FrontPorts: []FrontPort{
+        },
+        RearPorts: []RearPort{
+        },
+        ModuleBays: []ModuleBay{
+            { Name: "PSU1", Label: "", Position: "PSU1" },
+            { Name: "PSU2", Label: "", Position: "PSU2" },
+            { Name: "Storage bay A1", Label: "", Position: "1" },
+            { Name: "Storage bay A2", Label: "", Position: "2" },
+            { Name: "Storage bay A3", Label: "", Position: "3" },
+            { Name: "Storage bay A4", Label: "", Position: "4" },
+            { Name: "Storage bay A5", Label: "", Position: "5" },
+            { Name: "Storage bay A6", Label: "", Position: "6" },
+            { Name: "Storage bay B1", Label: "", Position: "7" },
+            { Name: "Storage bay B2", Label: "", Position: "8" },
+            { Name: "Storage bay B3", Label: "", Position: "9" },
+            { Name: "Storage bay B4", Label: "", Position: "10" },
+            { Name: "Storage bay B5", Label: "", Position: "11" },
+            { Name: "Storage bay B6", Label: "", Position: "12" },
+            { Name: "Storage bay C1", Label: "", Position: "13" },
+            { Name: "Storage bay C2", Label: "", Position: "14" },
+            { Name: "Storage bay C3", Label: "", Position: "15" },
+            { Name: "Storage bay C4", Label: "", Position: "16" },
+            { Name: "Storage bay C5", Label: "", Position: "17" },
+            { Name: "Storage bay C6", Label: "", Position: "18" },
+            { Name: "Storage bay D1", Label: "", Position: "19" },
+            { Name: "Storage bay D2", Label: "", Position: "20" },
+            { Name: "Storage bay D3", Label: "", Position: "21" },
+            { Name: "Storage bay D4", Label: "", Position: "22" },
+            { Name: "Storage bay D5", Label: "", Position: "23" },
+            { Name: "Storage bay D6", Label: "", Position: "24" },
+        },
+			  DeviceBays: []DeviceBay{
+            { Name: "Node A", Label: "" },
+            { Name: "Node B", Label: "" },
+            { Name: "Node C", Label: "" },
+            { Name: "Node D", Label: "" },
+        },
+        InventoryItems: []InventoryItem{
+        },
+        Interfaces: []Interface{
+        },
+    },
     "AS-2115HS-TNR": {
         Manufacturer: "Supermicro",
         Model: "AS-2115HS-TNR",
